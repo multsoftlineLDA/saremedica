@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>msline_saramedica - O Futuro da Gestão de Saúde em Angola</title>
+    <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+    <!-- Vanta.js & Three.js for animated background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+    <!-- Anime.js for animations -->
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- Tailwind CSS Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4B006E',
+                        'primary-dark': '#3A0055',
+                        'secondary': '#E4007F',
+                        'secondary-light': '#FF69B4',
+                        'light': '#F8F9FA',
+                        'dark': '#121212',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-light text-gray-800 font-sans antialiased">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div
+                class="flex justify-between items-center bg-white/80 backdrop-blur-md rounded-full px-6 py-3 shadow-md">
+                <a href="#" class="flex items-center space-x-2">
+                 <img src="./assets/images/logo.png" alt="Logo Saramedica" width="40" height="40">
+                   
+                    <span class="text-2xl font-bold text-primary">saremedica</span>
+                </a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#funcionalidades" class="text-gray-600 hover:text-secondary transition">Funcionalidades</a>
+                    <a href="#como-funciona" class="text-gray-600 hover:text-secondary transition">Como Funciona</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-secondary transition">Contacto</a>
+                </nav>
+                <a href="#contacto"
+                    class="hidden md:inline-block bg-secondary hover:bg-primary text-white font-bold py-2 px-6 rounded-full transition-all duration-300 transform hover:scale-105">Registar
+                    Instituição</a>
+                <button id="mobile-menu-button" class="md:hidden text-primary"><i data-feather="menu"
+                        class="w-8 h-8"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg mx-6 rounded-lg">
+            <a href="#funcionalidades"
+                class="block text-center py-3 px-4 text-gray-600 hover:text-secondary">Funcionalidades</a>
+            <a href="#como-funciona" class="block text-center py-3 px-4 text-gray-600 hover:text-secondary">Como
+                Funciona</a>
+            <a href="#contacto" class="block text-center py-3 px-4 text-gray-600 hover:text-secondary">Contacto</a>
+            <a href="#contacto"
+                class="block text-center py-4 px-4 bg-secondary text-white font-bold rounded-b-lg">Registar
+                Instituição</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen min-h-[700px] w-full flex items-center justify-center text-white overflow-hidden">
+        <div id="vanta-bg" class="vanta-container"></div>
+        <div class="content-container text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 animate-fade-in-down">A Revolução na
+                Gestão de Saúde em Angola</h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 opacity-90 animate-fade-in-up">msline_saramedica conecta
+                hospitais, médicos e pacientes numa plataforma inteligente, segura e acessível.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#contacto"
+                    class="bg-white text-secondary font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">Pedir
+                    Demonstração</a>
+                <a href="#funcionalidades"
+                    class="border-2 border-white text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 hover:bg-white hover:text-secondary">Saber
+                    Mais</a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 w-full flex justify-center content-container"><a href="#funcionalidades"
+                class="animate-bounce"><i data-feather="arrow-down" class="w-8 h-8 text-white"></i></a></div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <section id="funcionalidades" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 scroll-animation">Um Ecossistema de
+                        Saúde Completo</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto scroll-animation">Desde a administração central
+                        até ao cuidado contínuo do paciente, temos a solução.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-light p-8 rounded-xl card-hover scroll-animation">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6"><i
+                                data-feather="globe" class="text-primary w-8 h-8"></i></div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Plataforma Web</h3>
+                        <p class="text-gray-600">Administração total do hospital, finanças, relatórios e gestão de
+                            agências. Controlo centralizado e eficiente.</p>
+                    </div>
+                    <div class="bg-light p-8 rounded-xl card-hover scroll-animation">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6"><i
+                                data-feather="monitor" class="text-secondary w-8 h-8"></i></div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Aplicação Desktop</h3>
+                        <p class="text-gray-600">Ferramentas focadas para departamentos específicos como o corpo
+                            clínico, laboratórios e faturação.</p>
+                    </div>
+                    <div class="bg-light p-8 rounded-xl card-hover scroll-animation">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6"><i
+                                data-feather="smartphone" class="text-primary w-8 h-8"></i></div>
+                        <h3 class="text-xl font-bold text-primary mb-3">App do Paciente</h3>
+                        <p class="text-gray-600">Marcar consultas, seguir medicação, comunicar com o médico e aceder ao
+                            seu histórico de saúde.</p>
+                    </div>
+                    <div class="bg-light p-8 rounded-xl card-hover scroll-animation">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6"><i
+                                data-feather="user-check" class="text-secondary w-8 h-8"></i></div>
+                        <h3 class="text-xl font-bold text-primary mb-3">App do Médico</h3>
+                        <p class="text-gray-600">Um consultório virtual para acompanhar pacientes, enviar recomendações
+                            e gerir a sua agenda de forma remota.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="como-funciona" class="py-20 bg-light">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 scroll-animation">Simples de Começar,
+                        Poderoso para Crescer</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto scroll-animation">Em três passos simples, a sua
+                        instituição estará pronta para o futuro da saúde.</p>
+                </div>
+                <div class="relative">
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-primary/20 -translate-y-1/2">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+                        <div class="text-center scroll-animation">
+                            <div class="relative inline-block">
+                                <div
+                                    class="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-3xl font-bold mb-4">
+                                    1</div>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Registo e Análise</h3>
+                            <p class="text-gray-600">Entre em contacto connosco. A nossa equipa analisará as
+                                necessidades da sua instituição.</p>
+                        </div>
+                        <div class="text-center scroll-animation">
+                            <div class="relative inline-block">
+                                <div
+                                    class="w-24 h-24 bg-secondary text-white rounded-full flex items-center justify-center text-3xl font-bold mb-4">
+                                    2</div>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Implementação</h3>
+                            <p class="text-gray-600">Instalamos e configuramos o sistema (Web, Desktop) e damos formação
+                                à sua equipa.</p>
+                        </div>
+                        <div class="text-center scroll-animation">
+                            <div class="relative inline-block">
+                                <div
+                                    class="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-3xl font-bold mb-4">
+                                    3</div>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Lançamento</h3>
+                            <p class="text-gray-600">A sua instituição, médicos e pacientes começam a usar a plataforma
+                                e a sentir os benefícios.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 bg-gradient-to-r from-primary to-secondary">
+            <div class="container mx-auto px-6 text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 scroll-animation">Pronto para Modernizar a Sua
+                    Instituição?</h2>
+                <p class="text-lg max-w-3xl mx-auto mb-10 scroll-animation">Preencha o formulário e a nossa equipa
+                    entrará em contacto para agendar uma demonstração gratuita e sem compromisso.</p>
+                <div class="max-w-2xl mx-auto bg-white/90 backdrop-blur-md rounded-xl shadow-2xl p-8 scroll-animation">
+                    <form id="registration-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div><label for="institution_name"
+                                    class="text-left block text-sm font-medium text-primary mb-1">Nome da
+                                    Instituição</label><input type="text" id="institution_name" name="institution_name"
+                                    required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-secondary text-gray-800">
+                            </div>
+                            <div><label for="contact_person"
+                                    class="text-left block text-sm font-medium text-primary mb-1">Pessoa de
+                                    Contacto</label><input type="text" id="contact_person" name="contact_person"
+                                    required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-secondary text-gray-800">
+                            </div>
+                            <div><label for="email"
+                                    class="text-left block text-sm font-medium text-primary mb-1">Email</label><input
+                                    type="email" id="email" name="email" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-secondary text-gray-800">
+                            </div>
+                            <div><label for="phone"
+                                    class="text-left block text-sm font-medium text-primary mb-1">Telefone</label><input
+                                    type="tel" id="phone" name="phone" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-secondary text-gray-800">
+                            </div>
+                        </div>
+                        <button type="submit" id="submit-button"
+                            class="w-full mt-8 bg-secondary hover:bg-primary text-white font-bold py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg">Submeter
+                            Pedido</button>
+                    </form>
+                    <div id="form-feedback" class="mt-4 text-center h-5"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-gray-300 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8 text-center md:text-left">
+                <div><a href="#" class="flex items-center justify-center md:justify-start space-x-2 mb-4">
+                    <img src="./assets/images/logo.png" alt="Logo Saramedica" width="40" height="40">
+                    <span class="text-xl font-bold text-white">msline_saramedica</span></a>
+                    <p class="text-sm">Um produto da <strong>Mult Soft Line, Lda</strong>, a inovar a saúde em Angola.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#funcionalidades" class="hover:text-secondary transition">Funcionalidades</a></li>
+                        <li><a href="#como-funciona" class="hover:text-secondary transition">Como Funciona</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">Termos de Serviço</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center justify-center md:justify-start"><i data-feather="mail"
+                                class="w-4 h-4 mr-2"></i><span>multsoftline@hotmail.com</span></li>
+                        <li class="flex items-center justify-center md:justify-start"><i data-feather="phone"
+                                class="w-4 h-4 mr-2"></i><span>(+244) 922 411 734</span></li>
+                        <li class="flex items-center justify-center md:justify-start"><i data-feather="map-pin"
+                                class="w-4 h-4 mr-2"></i><span>Luanda, Angola</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Siga-nos</h4>
+                    <div class="flex space-x-4 justify-center md:justify-start"><a href="https://www.linkedin.com/in/mult-soft-line-11744731b/"
+                            class="hover:text-secondary transition"><i data-feather="linkedin"></i></a><a href="https://www.linkedin.com/in/mult-soft-line-11744731b/"
+                            class="hover:text-secondary transition"><i data-feather="instagram"></i></a><a href="https://www.facebook.com/multsoftlineao"
+                            class="hover:text-secondary transition"><i data-feather="facebook"></i></a></div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-700 text-center">
+                <p class="text-sm">© 2025 Mult Soft Line, Lda — Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="download-popup-overlay">
+        <div class="download-popup bg-white rounded-xl shadow-2xl p-8 max-w-md w-11/12 text-center">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i data-feather="check" class="w-12 h-12 text-green-500"></i>
+            </div>
+            <h2 class="text-2xl font-bold text-primary mb-3">Pedido Recebido!</h2>
+            <p class="text-gray-600 mb-6">O seu pedido de demonstração foi registado com sucesso. O download do nosso
+                apresentador começará em breve.</p>
+            <a id="download-button" href="#" download="Saramedica_Apresentacao.zip"
+                class="w-full block bg-gray-300 text-white font-bold py-4 px-8 rounded-lg transition-colors cursor-not-allowed">
+                Aguarde... (<span id="countdown-timer">10</span>s)
+            </a>
+            <button id="close-popup-button" class="mt-4 text-sm text-gray-500 hover:text-primary">Fechar</button>
+        </div>
+    </div>
+
+    <script src="scripts/vanta.init.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/form.js"></script>
+</body>
+
+</html>
