@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let seconds = 10;
         
         // --- !!! IMPORTANTE: Coloque aqui o link para o seu ficheiro .zip ou .exe !!! ---
-        const downloadLink = 'assets/download/msline_saremedica.zip'; // Exemplo
+        const downloadLink = 'https://github.com/multsoftlineLDA/saremedica/tree/main/assets/donwload/msline_saremedica.zip'; // Exemplo
         downloadButton.href = downloadLink;
         
         // Reset button state
